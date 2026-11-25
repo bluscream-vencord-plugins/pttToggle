@@ -1,12 +1,12 @@
-# PTTToggle
+# PttToggle
 
-Adds a push-to-talk toggle checkbox to the microphone button context menu next to Input Profile.
+Adds push to talk and Krisp toggles to the microphone button's context menu.
 
 ## Features
 
-- Quick toggle for push-to-talk mode directly from the microphone context menu
-- Visual checkbox indicator showing current PTT state
-- Instant mode switching without navigating to settings
+- Switch between push to talk and voice activity from the menu. Switching to push to talk warns you when no push to talk keybind is set.
+- Turn Krisp noise cancellation on or off, shown only where Krisp is supported.
+- Optional: use a fixed voice activity sensitivity while Krisp is off. Your previous sensitivity is restored when Krisp is turned on again or the plugin is stopped.
 
 
 
@@ -29,7 +29,7 @@ winget install -e --id OpenJS.NodeJS
 npm install -g pnpm
 git clone https://github.com/Equicord/Equicord Equicord
 New-Item -ItemType Directory -Force -Path "Equicord\src\userplugins" | Out-Null
-git clone https://github.com/bluscream-vencord-plugins/blu-pttToggle.git -b "main" "Equicord\src\userplugins\blu-pttToggle"
+git clone https://github.com/bluscream-vencord-plugins/pttToggle.git -b "main" "Equicord\src\userplugins\pttToggle"
 cd "Equicord"
 npm install -g pnpm
 pnpm install --frozen-lockfile
